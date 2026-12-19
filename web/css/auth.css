@@ -213,6 +213,7 @@
     font: inherit;
     font-weight: 600;
     font-size: 0.95rem;
+    text-decoration: none;
     cursor: pointer;
     transition:
         transform 0.18s ease,
@@ -221,6 +222,16 @@
 .provider-btn:hover {
     transform: translateY(-1px);
     border-color: rgba(255, 255, 255, 0.22);
+}
+/* Light spinner on the dark provider buttons while the redirect is in flight */
+.provider-btn .spinner {
+    border-color: rgba(255, 255, 255, 0.25);
+    border-top-color: var(--ink);
+}
+.provider-btn.loading .spinner { display: inline-block; }
+.provider-btn.loading {
+    opacity: 0.85;
+    pointer-events: none;
 }
 .provider-icon {
     width: 20px;

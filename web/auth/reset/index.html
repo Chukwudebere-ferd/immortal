@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Set a new password — Immortal</title>
+  <meta name="description" content="Choose a new password for your Immortal account.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../../assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/auth.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="../../" aria-label="Immortal home">
+        <img src="../../assets/images/logo.svg" alt="" width="34" height="34">
+        <span>Immortal</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="forgot-wrap">
+      <section class="forgot-card" aria-labelledby="reset-title">
+        <img src="../../assets/images/logo.svg" alt="" width="52" height="52">
+        <h1 id="reset-title">Set a new password</h1>
+        <p class="auth-sub">Choose a new password for your account. You'll sign in with it afterwards.</p>
+
+        <form id="reset-form" novalidate>
+          <div class="field">
+            <label for="reset-password">New password</label>
+            <div class="password-wrap">
+              <input class="text-input" id="reset-password" name="password" type="password" autocomplete="new-password" placeholder="Enter new password" required>
+              <button type="button" class="pw-toggle" data-toggle-password aria-pressed="false" aria-label="Show password">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">
+            <span class="spinner" aria-hidden="true"></span>Set new password
+          </button>
+          <p class="form-status" data-form-status="reset-form" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <a class="back-link" href="../">Request a new reset link</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-wrap">
+      <p>© <span id="year">2026</span> Immortal · Uptime &amp; API monitoring</p>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../../privacy/">Privacy</a>
+        <a href="../../terms/">Terms</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../../js/app.js"></script>
+</body>
+</html>

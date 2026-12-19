@@ -23,7 +23,6 @@
       </a>
       <nav class="primary-nav" aria-label="Primary">
         <a href="../">Home</a>
-        <a href="../dashboard/">Dashboard preview</a>
       </nav>
     </div>
   </header>
@@ -85,18 +84,20 @@
         <h1 id="auth-title">Sign in to Immortal</h1>
         <p class="auth-sub">Check your monitors, incidents, and status pages.</p>
 
-        <button type="button" class="provider-btn" data-provider="GitHub">
+        <a class="provider-btn" href="../api/auth/github">
+          <span class="spinner" aria-hidden="true"></span>
           <img class="provider-icon icon-invert" src="../assets/icons/github.svg" alt="" width="20" height="20">
           Continue with GitHub
-        </button>
-        <button type="button" class="provider-btn" data-provider="Google">
+        </a>
+        <a class="provider-btn" href="../api/auth/google">
+          <span class="spinner" aria-hidden="true"></span>
           <img class="provider-icon" src="../assets/icons/google.svg" alt="" width="20" height="20">
           Continue with Google
-        </button>
+        </a>
 
         <p class="divider">or continue with email</p>
 
-        <form id="login-form" data-mock data-done="Design mockup — sign-in and account creation connect in the functions step." novalidate>
+        <form id="login-form" novalidate>
           <div class="field">
             <label for="login-email">Email</label>
             <input class="text-input" id="login-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@company.com" required>

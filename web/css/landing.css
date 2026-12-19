@@ -121,6 +121,7 @@
 .cta-card h2 { margin: 0 auto 12px; }
 .cta-card > p { max-width: 34rem; margin: 0 auto 28px; }
 .cta-card .capture-form { max-width: 540px; }
+.site-footer { overflow: hidden; }
 
 @media (max-width: 1024px) {
   .tour { grid-template-columns: 1fr; gap: 36px; }

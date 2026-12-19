@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Dashboard — Immortal</title>
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="../" aria-label="Immortal home">
+        <img src="../assets/images/logo.svg" alt="" width="32" height="32">
+        <span>Immortal</span>
+      </a>
+      <nav aria-label="Dashboard">
+        <p class="side-group-label">Platform</p>
+        <div class="side-nav">
+          <a class="side-link active" href="./" aria-current="page">Overview</a>
+          <a class="side-link" href="#monitors">Monitors</a>
+          <a class="side-link" href="#incidents">Incidents <span class="side-badge">1 open</span></a>
+          <a class="side-link" href="#monitors">Status Pages</a>
+        </div>
+        <p class="side-group-label">System</p>
+        <div class="side-nav">
+          <a class="side-link" href="#monitors">Alert channels</a>
+          <a class="side-link" href="#monitors">Settings</a>
+          <a class="side-link" href="../admin/">Admin panel</a>
+        </div>
+      </nav>
+      <div class="side-user">
+        <span class="avatar" aria-hidden="true">YO</span>
+        <div class="side-user-meta">you@example.com<a href="../">Sign out</a></div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="side-btn" type="button" data-side-toggle aria-expanded="false" aria-controls="sidebar" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <h1 class="page-title">Dashboard</h1>
+        <input class="text-input" type="search" placeholder="Search monitors…" aria-label="Search monitors" data-filter-target="#monitor-rows li">
+        <select class="text-input" id="status-filter" aria-label="Filter by status">
+          <option value="all">All statuses</option>
+          <option value="up">Up</option>
+          <option value="down">Down</option>
+        </select>
+        <form id="dash-add-form" data-mock data-done="Design mockup — creating monitors connects in the functions step." style="display:contents">
+          <button class="btn btn-primary" type="submit"><span class="spinner" aria-hidden="true"></span>Add monitor</button>
+        </form>
+      </header>
+
+      <main class="content" id="main">
+        <p class="form-status" data-form-status="dash-add-form" role="status" aria-live="polite" style="margin:0"></p>
+
+        <div class="stat-row">
+          <div class="stat-card">
+            <p class="stat-label">Monitors up</p>
+            <p class="stat-value">11<span class="stat-unit">/ 12</span></p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Avg. uptime · 30 days</p>
+            <p class="stat-value">99.9%</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Avg. response</p>
+            <p class="stat-value">184<span class="stat-unit">ms</span> <span class="delta delta-up">−8%</span></p>
+          </div>
+        </div>
+
+        <section class="panel" aria-labelledby="dash-chart-title">
+          <h2 class="panel-title" id="dash-chart-title">Response time</h2>
+          <p>Average latency across all monitors, last 24 hours.</p>
+          <svg class="chart" viewBox="0 0 560 180" role="img" aria-label="Response time over the last 24 hours, averaging 184 milliseconds">
+            <defs>
+              <linearGradient id="darea" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+                <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g stroke="#ffffff" stroke-opacity=".08" stroke-dasharray="3 5">
+              <line x1="0" y1="45" x2="560" y2="45"/><line x1="0" y1="90" x2="560" y2="90"/><line x1="0" y1="135" x2="560" y2="135"/>
+            </g>
+            <path d="M0 118 L40 108 L80 124 L120 96 L160 104 L200 82 L240 92 L280 70 L320 84 L360 62 L400 76 L440 58 L480 72 L520 64 L560 74 L560 180 L0 180 Z" fill="url(#darea)"/>
+            <path d="M0 118 L40 108 L80 124 L120 96 L160 104 L200 82 L240 92 L280 70 L320 84 L360 62 L400 76 L440 58 L480 72 L520 64 L560 74" fill="none" stroke="#f5f5f5" stroke-width="2"/>
+          </svg>
+          <div class="chart-axis"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>Now</span></div>
+        </section>
+
+        <div class="two-col">
+          <section class="panel" id="monitors" aria-labelledby="monitors-title">
+            <h2 class="panel-title" id="monitors-title">Monitors</h2>
+            <p>Latest check per monitor. Use search or the status filter above.</p>
+            <ul class="monitor-list" id="monitor-rows">
+              <li data-status-row data-status="up"><span class="dot dot-up"></span><span class="monitor-name">api.example.com</span><span class="monitor-meta">200 · 121ms</span><span class="tag tag-up">Up</span></li>
+              <li data-status-row data-status="up"><span class="dot dot-up"></span><span class="monitor-name">www.example.com</span><span class="monitor-meta">200 · 168ms</span><span class="tag tag-up">Up</span></li>
+              <li data-status-row data-status="up"><span class="dot dot-up"></span><span class="monitor-name">blog.example.com</span><span class="monitor-meta">200 · 143ms</span><span class="tag tag-up">Up</span></li>
+              <li data-status-row data-status="down"><span class="dot dot-down"></span><span class="monitor-name">checkout.example.com</span><span class="monitor-meta">503 · 2m ago</span><span class="tag tag-down">Down</span></li>
+              <li data-status-row data-status="up"><span class="dot dot-up"></span><span class="monitor-name">status.example.com</span><span class="monitor-meta">200 · 98ms</span><span class="tag tag-up">Up</span></li>
+            </ul>
+          </section>
+
+          <section class="panel" id="incidents" aria-labelledby="incidents-title">
+            <h2 class="panel-title" id="incidents-title">Recent incidents</h2>
+            <p>Open and recently resolved, newest first.</p>
+            <ol class="timeline">
+              <li><time>09:31</time><p>checkout.example.com — timeout from check worker</p><span class="tag tag-down">Open</span></li>
+              <li><time>Yesterday</time><p>api.example.com — 500s for 4 minutes, then recovered</p><span class="tag tag-up">Resolved</span></li>
+              <li><time>Mon</time><p>www.example.com — slow response over 2s threshold</p><span class="tag tag-up">Resolved</span></li>
+            </ol>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Forgot password — Immortal</title>
+  <meta name="description" content="Reset your Immortal password by email.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../../assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../css/base.css">
+  <link rel="stylesheet" href="../../css/auth.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="../../" aria-label="Immortal home">
+        <img src="../../assets/images/logo.svg" alt="" width="34" height="34">
+        <span>Immortal</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="forgot-wrap">
+      <section class="forgot-card" aria-labelledby="forgot-title">
+        <img src="../../assets/images/logo.svg" alt="" width="52" height="52">
+        <h1 id="forgot-title">Reset your password</h1>
+        <p class="auth-sub">Enter the email on your account. If it exists, we will send a link to choose a new password.</p>
+
+        <form id="forgot-form" data-mock data-done="Design mockup — reset emails connect in the functions step." novalidate>
+          <div class="field">
+            <label for="forgot-email">Email</label>
+            <input class="text-input" id="forgot-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@company.com" required autofocus>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">
+            <span class="spinner" aria-hidden="true"></span>Send reset link
+          </button>
+          <p class="form-status" data-form-status="forgot-form" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <a class="back-link" href="../">&larr; Back to sign in</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-wrap">
+      <p>© <span id="year">2026</span> Immortal · Uptime &amp; API monitoring</p>
+    </div>
+  </footer>
+
+  <script src="../../js/app.js"></script>
+</body>
+</html>

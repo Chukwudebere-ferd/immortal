@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Sign in — Immortal</title>
+  <meta name="description" content="Sign in to Immortal with GitHub, Google, or email and password — or create a free account.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="../" aria-label="Immortal home">
+        <img src="../assets/images/logo.svg" alt="" width="34" height="34">
+        <span>Immortal</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <a href="../">Home</a>
+        <a href="../dashboard/">Dashboard preview</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="auth-layout">
+    <section class="auth-display" aria-label="Immortal preview">
+      <div>
+        <p class="display-eyebrow"><span class="dot dot-up"></span> Uptime &amp; API monitoring</p>
+        <h2 class="display-title" style="margin-top:18px">Every site you own, watched around the clock.</h2>
+        <p class="display-sub" style="margin-top:16px">Scheduled checks, response-time history, and an email the second something fails — before your users notice.</p>
+      </div>
+      <div class="display-frame-wrap">
+        <div class="mini-frame" aria-hidden="true">
+          <div class="mini-top">
+            <img src="../assets/images/logo.svg" alt="" width="24" height="24">
+            <span class="mini-url">immortal.app/dashboard</span>
+            <span class="pill pill-up"><span class="dot dot-up"></span> Operational</span>
+          </div>
+          <div class="mini-stats">
+            <div class="mini-stat">
+              <p class="mini-stat-label">Uptime · 30 days</p>
+              <p class="mini-stat-value">99.98% <span class="delta delta-up">+0.02%</span></p>
+            </div>
+            <div class="mini-stat">
+              <p class="mini-stat-label">Avg. response</p>
+              <p class="mini-stat-value">184<span style="font-size:.85rem;color:var(--mute)">ms</span> <span class="delta delta-up">−12ms</span></p>
+            </div>
+            <div class="mini-stat">
+              <p class="mini-stat-label">Open incidents</p>
+              <p class="mini-stat-value">1 <span class="delta delta-down">1 down</span></p>
+            </div>
+          </div>
+          <div class="mini-chart-card">
+            <p class="mini-chart-title">Response time</p>
+            <p class="mini-chart-figure">184ms <span class="delta delta-up">−8% vs yesterday</span></p>
+            <svg class="chart" viewBox="0 0 560 150" role="img" aria-label="Response time chart averaging 184 milliseconds">
+              <defs>
+                <linearGradient id="aarea" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0 96 L70 84 L140 104 L210 76 L280 88 L350 60 L420 74 L490 54 L560 66 L560 150 L0 150 Z" fill="url(#aarea)"/>
+              <path d="M0 96 L70 84 L140 104 L210 76 L280 88 L350 60 L420 74 L490 54 L560 66" fill="none" stroke="#f5f5f5" stroke-width="2"/>
+            </svg>
+            <div class="chart-axis"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>Now</span></div>
+          </div>
+          <ul class="mini-monitors">
+            <li><span class="dot dot-up"></span><span class="mini-name">api.example.com</span><span class="mini-meta">200 · 121ms</span><span class="tag tag-up">Up</span></li>
+            <li><span class="dot dot-down"></span><span class="mini-name">checkout.example.com</span><span class="mini-meta">503 · 2m ago</span><span class="tag tag-down">Down</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="auth-form-col" aria-labelledby="auth-title">
+      <div class="auth-box">
+        <a class="back-link" href="../">&larr; Back to home</a>
+        <h1 id="auth-title">Sign in to Immortal</h1>
+        <p class="auth-sub">Check your monitors, incidents, and status pages.</p>
+
+        <button type="button" class="provider-btn" data-provider="GitHub">
+          <img class="provider-icon icon-invert" src="../assets/icons/github.svg" alt="" width="20" height="20">
+          Continue with GitHub
+        </button>
+        <button type="button" class="provider-btn" data-provider="Google">
+          <img class="provider-icon" src="../assets/icons/google.svg" alt="" width="20" height="20">
+          Continue with Google
+        </button>
+
+        <p class="divider">or continue with email</p>
+
+        <form id="login-form" data-mock data-done="Design mockup — sign-in and account creation connect in the functions step." novalidate>
+          <div class="field">
+            <label for="login-email">Email</label>
+            <input class="text-input" id="login-email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="you@company.com" required>
+          </div>
+          <div class="field">
+            <label for="login-password">Password</label>
+            <div class="password-wrap">
+              <input class="text-input" id="login-password" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required>
+              <button type="button" class="pw-toggle" data-toggle-password aria-pressed="false" aria-label="Show password">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg>
+                Show
+              </button>
+            </div>
+            <p class="forgot-link-row"><a href="forgot-password/">Forgot password?</a></p>
+          </div>
+          <button class="btn btn-primary btn-lg btn-block" type="submit">
+            <span class="spinner" aria-hidden="true"></span>Sign in
+          </button>
+          <p class="form-status auth-form-status" data-form-status="login-form" role="status" aria-live="polite"></p>
+        </form>
+        <p class="auth-note">Have a one-time code? <a href="otp/">Enter it</a></p>
+
+        <p class="auth-note">By continuing you agree to be emailed downtime and recovery alerts for your monitors.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-wrap">
+      <p>© <span id="year">2026</span> Immortal · Uptime &amp; API monitoring</p>
+    </div>
+  </footer>
+
+  <script src="../js/app.js"></script>
+</body>
+</html>

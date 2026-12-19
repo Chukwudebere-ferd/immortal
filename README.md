@@ -22,24 +22,23 @@ outages from users instead of their own tooling. Effective monitoring needs to b
 
 Immortal is being designed around those four needs.
 
-## Planned capabilities
-
-Nothing below is implemented yet; this is the intended scope, in planned order.
-
 ### Monitoring
+
 - Scheduled health checks for websites and API endpoints
 - Detection of downtime and slow responses
 - API response-time tracking over time
 
 ### Incidents and uptime
+
 - Uptime percentages per monitor
 - Incident history (when checks failed, how long, and what recovered)
 
 ### Alerting
-- Notifications on downtime and recovery — planned channels: email first,
-  then Telegram and WhatsApp
+
+- Notifications on downtime and recovery — planned channels: email
 
 ### Status pages and real-time view
+
 - Public status pages per service
 - Live dashboard updates (planned via WebSockets or Server-Sent Events)
 
@@ -94,5 +93,4 @@ release; until then, no rights are granted to reuse this material.
 ## Author
 
 Built and maintained by [Chukwudebere-ferd](https://github.com/Chukwudebere-ferd)
-([elzipo.dev](https://github.com/Chukwudebere-ferd)). Part of a portfolio of
-software projects — see the GitHub profile for more.
+([elzipo.dev](https://github.com/Chukwudebere-ferd)).

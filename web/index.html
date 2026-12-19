@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en" data-type="software" data-motion="on">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Immortal — Website &amp; API monitoring</title>
+  <meta name="description" content="Immortal checks your websites and APIs on schedule, tracks response times, records incidents, and emails you before your users notice downtime.">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#top" aria-label="Immortal home">
+        <img src="assets/images/logo.svg" alt="" width="34" height="34">
+        <span>Immortal</span>
+      </a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="primary-nav" aria-label="Primary">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <span class="nav-actions">
+          <a class="btn btn-ghost" href="auth/">Sign in</a>
+          <a class="btn btn-primary" href="auth/">Add a monitor</a>
+        </span>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" data-enter>
+      <div class="wrap">
+        <p class="eyebrow"><span class="dot dot-up"></span> Uptime &amp; API monitoring</p>
+        <h1>Know your site is down before your users do.</h1>
+        <p class="lede">Immortal checks your websites and APIs on schedule, records every response time, and emails you the moment something fails — with the incident history to prove your uptime.</p>
+        <form class="capture-form" id="hero-form" data-mock data-done="Design mockup — accounts connect in the functions step." novalidate>
+          <label class="visually-hidden" for="hero-email">Work email</label>
+          <input class="text-input" id="hero-email" name="email" type="email" inputmode="email" autocomplete="email" placeholder="Work email" required>
+          <button class="btn btn-primary btn-lg" type="submit"><span class="spinner" aria-hidden="true"></span>Start free</button>
+        </form>
+        <p class="form-status" data-form-status="hero-form" role="status" aria-live="polite"></p>
+        <p class="trust-row"><span>No credit card</span><span>Cancel anytime</span><span>Email alerts in seconds</span></p>
+      </div>
+
+      <div class="frame-wrap">
+        <div class="app-frame" id="preview" aria-label="Immortal dashboard preview">
+          <div class="app-top">
+            <img src="assets/images/logo.svg" alt="" width="24" height="24">
+            <span class="app-url">immortal.app/dashboard</span>
+            <span class="pill pill-up"><span class="dot dot-up"></span> All systems operational</span>
+          </div>
+          <div class="stat-row">
+            <div class="stat-card">
+              <p class="stat-label">Uptime · 30 days</p>
+              <p class="stat-value">99.98% <span class="delta delta-up">+0.02%</span></p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Avg. response</p>
+              <p class="stat-value">184<span class="stat-unit">ms</span> <span class="delta delta-up">−12ms</span></p>
+            </div>
+            <div class="stat-card">
+              <p class="stat-label">Open incidents</p>
+              <p class="stat-value">1 <span class="delta delta-down">1 down</span></p>
+            </div>
+          </div>
+          <div class="chart-card">
+            <div class="chart-head">
+              <div>
+                <p class="card-title">Response time</p>
+                <p class="chart-figure">184ms <span class="delta delta-up">−8% vs yesterday</span></p>
+              </div>
+              <span class="pill">Last 24 hours</span>
+            </div>
+            <svg class="chart" viewBox="0 0 560 180" role="img" aria-label="Response time over the last 24 hours, averaging 184 milliseconds">
+              <defs>
+                <linearGradient id="area" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#ffffff" stop-opacity=".28"/>
+                  <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <g stroke="#ffffff" stroke-opacity=".08" stroke-dasharray="3 5">
+                <line x1="0" y1="45" x2="560" y2="45"/><line x1="0" y1="90" x2="560" y2="90"/><line x1="0" y1="135" x2="560" y2="135"/>
+              </g>
+              <path d="M0 118 L40 108 L80 124 L120 96 L160 104 L200 82 L240 92 L280 70 L320 84 L360 62 L400 76 L440 58 L480 72 L520 64 L560 74 L560 180 L0 180 Z" fill="url(#area)"/>
+              <path d="M0 118 L40 108 L80 124 L120 96 L160 104 L200 82 L240 92 L280 70 L320 84 L360 62 L400 76 L440 58 L480 72 L520 64 L560 74" fill="none" stroke="#f5f5f5" stroke-width="2"/>
+              <circle cx="360" cy="62" r="4" fill="#0a0a0a" stroke="#f5f5f5" stroke-width="2.5"/>
+            </svg>
+            <div class="chart-axis"><span>00:00</span><span>06:00</span><span>12:00</span><span>18:00</span><span>Now</span></div>
+          </div>
+          <ul class="monitor-list">
+            <li><span class="dot dot-up"></span><span class="monitor-name">api.example.com</span><span class="monitor-meta">200 · 121ms · 100%</span><span class="tag tag-up">Up</span></li>
+            <li><span class="dot dot-down"></span><span class="monitor-name">checkout.example.com</span><span class="monitor-meta">503 · 2m ago</span><span class="tag tag-down">Down</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="proof" aria-label="What Immortal covers">
+      <div class="wrap">
+        <p>Built for developers, freelancers &amp; agencies</p>
+        <div class="proof-chips">
+          <span>Website checks</span><span>API checks</span><span>Email alerts</span><span>Incident history</span><span>Response-time tracking</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Everything you need to stay ahead of downtime</h2>
+          <p>One system from first check to resolved incident — detect, record, alert, prove.</p>
+        </div>
+        <div class="tour">
+          <ol class="tour-list" style="list-style:none">
+            <li class="tour-item">
+              <span class="tour-no">01</span>
+              <h3>Scheduled checks</h3>
+              <p>Websites and APIs checked on a schedule, around the clock — not just when someone happens to look. Status, latency, and failures recorded every time.</p>
+            </li>
+            <li class="tour-item">
+              <span class="tour-no">02</span>
+              <h3>Instant email alerts</h3>
+              <p>Downtime and recovery alerts reach your inbox the second a check fails — with what broke, where, and when.</p>
+            </li>
+            <li class="tour-item">
+              <span class="tour-no">03</span>
+              <h3>Incidents &amp; uptime</h3>
+              <p>Every failure kept with its start, duration, and recovery, plus uptime percentages per monitor you can show anyone.</p>
+            </li>
+            <li class="tour-item">
+              <span class="tour-no">04</span>
+              <h3>Public status pages</h3>
+              <p>Share live state and incident history on a page under your own name. <span class="chip-soon">Planned</span></p>
+            </li>
+          </ol>
+          <div class="tour-visual">
+            <div class="panel">
+              <h3 class="panel-title">One incident, start to finish</h3>
+              <p>checkout.example.com times out at 09:31. Immortal records it, emails you, and closes the incident when the site recovers at 09:40.</p>
+              <ol class="timeline" style="margin-top:8px">
+                <li><time>09:31</time><p>Timeout detected — alert sent by email</p><span class="tag tag-down">Down</span></li>
+                <li><time>09:33</time><p>Incident acknowledged</p><span class="tag tag-up">Working</span></li>
+                <li><time>09:40</time><p>Responding again — recovery email sent</p><span class="tag tag-up">Resolved</span></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="types">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>More than uptime — checks that catch problems early</h2>
+          <p>Website and API monitoring first. Deeper checks next, on the roadmap.</p>
+        </div>
+        <div class="type-grid">
+          <article class="type-card">
+            <h3>Website &amp; API</h3>
+            <p>Status codes, response times, and content checks for sites and endpoints.</p>
+          </article>
+          <article class="type-card">
+            <h3>SSL certificates</h3>
+            <p>Alerted before a certificate expires, not after browsers start warning visitors.</p>
+            <span class="chip-soon">Planned</span>
+          </article>
+          <article class="type-card">
+            <h3>Domain expiry</h3>
+            <p>Know when a domain is close to lapsing while there is still time to renew it.</p>
+            <span class="chip-soon">Planned</span>
+          </article>
+          <article class="type-card">
+            <h3>Cron &amp; heartbeat</h3>
+            <p>Scheduled jobs ping Immortal; a missed ping means the job never ran.</p>
+            <span class="chip-soon">Planned</span>
+          </article>
+          <article class="type-card">
+            <h3>DNS records</h3>
+            <p>Hostname stops resolving? You hear it from Immortal, not from bouncing email.</p>
+            <span class="chip-soon">Planned</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="alerts">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Alerts that reach you fast</h2>
+          <p>Email first — the moment a check fails. More channels as they ship.</p>
+        </div>
+        <div class="two-col">
+          <article class="panel">
+            <h3 class="panel-title">Email first, more channels next</h3>
+            <p>Downtime and recovery alerts go to your inbox the second a check fails — with what broke, where, and when.</p>
+            <ul class="feat-list">
+              <li>Email alerts on downtime and recovery</li>
+              <li>Telegram alerts <span class="chip-soon">Planned</span></li>
+              <li>WhatsApp alerts <span class="chip-soon">Planned</span></li>
+            </ul>
+          </article>
+          <article class="panel" aria-label="Public status page preview">
+            <h3 class="panel-title">A status page your users can trust</h3>
+            <p>Share current state and incident history on a public page under your own name.</p>
+            <span class="status-domain">status.example.com</span>
+            <ul class="monitor-list">
+              <li><span class="dot dot-up"></span><span class="monitor-name">Website</span><span class="tag tag-up">Operational</span></li>
+              <li><span class="dot dot-up"></span><span class="monitor-name">API</span><span class="tag tag-up">Operational</span></li>
+              <li><span class="dot dot-down"></span><span class="monitor-name">Checkout</span><span class="tag tag-down">Incident</span></li>
+            </ul>
+            <span class="chip-soon">Status pages planned</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Simple pricing</h2>
+          <p>Start free. Upgrade only when you need more monitors.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card">
+            <p class="price-name">Free</p>
+            <p>For a first site or side project.</p>
+            <p class="price-amount">$0 <span>forever</span></p>
+            <ul class="feat-list">
+              <li>10 monitors</li>
+              <li>Scheduled website &amp; API checks</li>
+              <li>Response-time history</li>
+              <li>Email alerts</li>
+            </ul>
+            <a class="btn btn-secondary btn-lg btn-block" href="auth/">Start with Free</a>
+          </article>
+          <article class="price-card featured">
+            <p class="price-name">Pro</p>
+            <p>For teams keeping client sites online.</p>
+            <p class="price-amount">$9 <span>per month</span></p>
+            <ul class="feat-list">
+              <li>100 monitors</li>
+              <li>Shorter check intervals</li>
+              <li>Incident history &amp; uptime reports</li>
+              <li>Priority alert delivery</li>
+            </ul>
+            <a class="btn btn-primary btn-lg btn-block" href="auth/">Start with Pro</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <details open>
+            <summary>How fast does Immortal run its first check?</summary>
+            <p>Seconds after you add a monitor — not on the next scheduled cycle. You see the first status and response time almost immediately.</p>
+          </details>
+          <details>
+            <summary>Which alert channels are included?</summary>
+            <p>Email alerts for downtime and recovery are included from the start. Telegram and WhatsApp alerts are planned next.</p>
+          </details>
+          <details>
+            <summary>Can I share uptime with my users?</summary>
+            <p>Public status pages are planned, so you can show live state and past incidents under your own name instead of screenshots.</p>
+          </details>
+          <details>
+            <summary>Do I need a credit card to start?</summary>
+            <p>No. Add monitors on the Free plan with just an account — upgrade only when you need more monitors or shorter intervals.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cta" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta-card">
+          <h2>Add your first monitor</h2>
+          <p>Give Immortal a URL. It starts checking on schedule and emails you when it goes down or recovers.</p>
+          <form class="capture-form" id="cta-form" data-mock data-done="Design mockup — scheduled checks connect in the next step." novalidate>
+            <label class="visually-hidden" for="cta-url">Website or API URL</label>
+            <input class="text-input" id="cta-url" name="url" type="url" inputmode="url" placeholder="https://your-site.com" autocomplete="off">
+            <button class="btn btn-primary btn-lg" type="submit"><span class="spinner" aria-hidden="true"></span>Add monitor</button>
+          </form>
+          <p class="form-status" data-form-status="cta-form" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-wrap">
+      <a class="brand brand-sm" href="#top"><img src="assets/images/logo.svg" alt="" width="24" height="24"><span>Immortal</span></a>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#features">Features</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+        <a href="auth/">Sign in</a>
+      </nav>
+      <p>© <span id="year">2026</span> Immortal · Uptime &amp; API monitoring</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>Admin — Immortal</title>
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" href="../assets/images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/base.css">
+  <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="../" aria-label="Immortal home">
+        <img src="../assets/images/logo.svg" alt="" width="32" height="32">
+        <span>Immortal</span>
+      </a>
+      <nav aria-label="Admin">
+        <p class="side-group-label">Admin</p>
+        <div class="side-nav">
+          <a class="side-link active" href="./" aria-current="page">Overview</a>
+          <a class="side-link" href="#users">Users</a>
+          <a class="side-link" href="#system">System</a>
+          <a class="side-link" href="#plans">Plans</a>
+        </div>
+        <p class="side-group-label">Product</p>
+        <div class="side-nav">
+          <a class="side-link" href="../dashboard/">User dashboard</a>
+          <a class="side-link" href="../">Back to site</a>
+        </div>
+      </nav>
+      <div class="side-user">
+        <span class="avatar" aria-hidden="true">AD</span>
+        <div class="side-user-meta">admin@example.com<a href="../">Sign out</a></div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <button class="side-btn" type="button" aria-expanded="false" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+        <h1 class="page-title">Admin</h1>
+        <input class="text-input" type="search" placeholder="Search users…" aria-label="Search users" data-filter-target="#user-rows tr">
+      </header>
+
+      <main class="content" id="main">
+        <div class="stat-row four">
+          <div class="stat-card">
+            <p class="stat-label">Total users</p>
+            <p class="stat-value">1,284</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Active monitors</p>
+            <p class="stat-value">8,412</p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Checks today</p>
+            <p class="stat-value">1.2<span class="stat-unit">M</span></p>
+          </div>
+          <div class="stat-card">
+            <p class="stat-label">Queue depth</p>
+            <p class="stat-value">0</p>
+          </div>
+        </div>
+
+        <section class="table-wrap" id="users" aria-labelledby="users-title">
+          <table class="data-table">
+            <caption id="users-title">Users</caption>
+            <thead>
+              <tr><th scope="col">Name</th><th scope="col">Email</th><th scope="col">Plan</th><th scope="col">Monitors</th><th scope="col">Status</th></tr>
+            </thead>
+            <tbody id="user-rows">
+              <tr><td>Ada Lovelace</td><td>ada@example.com</td><td><span class="tag tag-up">Pro</span></td><td>14</td><td>Active</td></tr>
+              <tr><td>Ben Carter</td><td>ben@example.com</td><td><span class="tag tag-up">Free</span></td><td>3</td><td>Active</td></tr>
+              <tr><td>Chidi Okafor</td><td>chidi@example.com</td><td><span class="tag tag-up">Pro</span></td><td>42</td><td>Active</td></tr>
+              <tr><td>Dana Kim</td><td>dana@example.com</td><td><span class="tag tag-up">Free</span></td><td>1</td><td>Invited</td></tr>
+              <tr><td>Emeka Nwosu</td><td>emeka@example.com</td><td><span class="tag tag-up">Pro</span></td><td>27</td><td>Active</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <div class="two-col">
+          <section class="panel" id="system" aria-labelledby="system-title">
+            <h2 class="panel-title" id="system-title">System</h2>
+            <p>Hosted services and workers behind Immortal.</p>
+            <ul class="monitor-list">
+              <li><span class="dot dot-up"></span><span class="monitor-name">PostgreSQL</span><span class="tag tag-up">Connected</span></li>
+              <li><span class="dot dot-up"></span><span class="monitor-name">Redis queue</span><span class="tag tag-up">Connected</span></li>
+              <li><span class="dot dot-up"></span><span class="monitor-name">Check workers</span><span class="tag tag-up">3 running</span></li>
+            </ul>
+          </section>
+
+          <section class="panel" id="plans" aria-labelledby="plans-title">
+            <h2 class="panel-title" id="plans-title">Plans</h2>
+            <p>Share of accounts by plan.</p>
+            <div class="bar-row">
+              <span>Free — 62%</span>
+              <div class="bar-track"><div class="bar-fill" style="width:62%"></div></div>
+            </div>
+            <div class="bar-row">
+              <span>Pro — 38%</span>
+              <div class="bar-track"><div class="bar-fill green" style="width:38%"></div></div>
+            </div>
+          </section>
+        </div>
+      </main>
+    </div>
+  </div>
+  <script src="../js/app.js"></script>
+</body>
+</html>
